@@ -2,7 +2,7 @@
 
 Your own gazette and podcast, built only from the sources you bring, with every sentence traceable to its source.
 
-This repo holds the BMS landing page: https://buildwizai.github.io/bms/
+This repo holds the BMS landing page: https://buildwizai.com/bms/ (served from GitHub Pages at https://buildwizai.github.io/bms/)
 
 BMS runs the same editorial workflow as [The AI Gazette](https://luongnv.com/news/) and the [Build Wiz AI podcast shows](https://luongnv.com/podcast/ai/): ingest → verify against sources → write → render → voice. One checked script becomes a written edition and a podcast episode. BMS is in hands-on pilots, with export-only output.
 
